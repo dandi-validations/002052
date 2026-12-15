@@ -1,0 +1,211 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-15 02:23:34,887 [    INFO] Validating 179 files
+2026-12-15 02:23:44,820 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-15 02:23:44,828 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-15 02:23:44,845 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-15 02:23:45,301 [    INFO] [1/179] sub-RErec3/sub-RErec3_ses-conditioning.nwb: OK
+2026-12-15 02:23:45,440 [    INFO] [2/179] sub-RErec3/sub-RErec3_ses-extinction.nwb: OK
+2026-12-15 02:23:45,531 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-15 02:23:45,576 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-15 02:23:45,584 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-15 02:23:45,762 [    INFO] [3/179] sub-RErec3/sub-RErec3_ses-contextextinctionretrieval_ecephys.nwb: OK
+2026-12-15 02:23:45,907 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-15 02:23:46,053 [    INFO] [4/179] sub-RErec3/sub-RErec3_ses-contextextinction_ecephys.nwb: OK
+2026-12-15 02:23:46,170 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-15 02:23:46,237 [    INFO] [5/179] sub-RErec3/sub-RErec3_ses-retrieval_ecephys.nwb: OK
+2026-12-15 02:23:46,285 [    INFO] [6/179] sub-SP1/sub-SP1_ses-extinction.nwb: OK
+2026-12-15 02:23:46,722 [    INFO] [7/179] sub-SP1/sub-SP1_ses-conditioning.nwb: OK
+2026-12-15 02:23:46,846 [    INFO] [8/179] sub-SP1/sub-SP1_ses-contextextinctionretrieval.nwb: OK
+2026-12-15 02:23:47,140 [    INFO] [9/179] sub-SP1/sub-SP1_ses-retrieval.nwb: OK
+2026-12-15 02:23:47,696 [    INFO] [10/179] sub-SP1/sub-SP1_ses-contextextinction.nwb: OK
+2026-12-15 02:23:47,736 [    INFO] [11/179] sub-SP1/sub-SP1_ses-habituation.nwb: OK
+2026-12-15 02:23:48,308 [    INFO] [12/179] sub-BUZ32-REC4/sub-BUZ32-REC4_ses-habituation_ecephys.nwb: OK
+2026-12-15 02:23:48,629 [    INFO] [13/179] sub-BUZ32-REC4/sub-BUZ32-REC4_ses-contextextinction_ecephys.nwb: OK
+2026-12-15 02:23:48,817 [    INFO] [14/179] sub-BUZ32-REC4/sub-BUZ32-REC4_ses-extinction.nwb: OK
+2026-12-15 02:23:48,953 [    INFO] [15/179] sub-BUZ32-REC4/sub-BUZ32-REC4_ses-conditioning_ecephys.nwb: 3 issues
+2026-12-15 02:23:48,965 [    INFO] [16/179] sub-BUZ32-REC4/sub-BUZ32-REC4_ses-contextextinctionretrieval_ecephys.nwb: OK
+2026-12-15 02:23:50,157 [    INFO] [17/179] sub-BUZ32-REC1/sub-BUZ32-REC1_ses-extinction.nwb: OK
+2026-12-15 02:23:50,210 [    INFO] [18/179] sub-BUZ32-REC1/sub-BUZ32-REC1_ses-contextextinctionretrieval_ecephys.nwb: OK
+2026-12-15 02:23:50,752 [    INFO] [19/179] sub-BUZ32-REC4/sub-BUZ32-REC4_ses-retrieval_ecephys.nwb: OK
+2026-12-15 02:23:50,859 [    INFO] [20/179] sub-BUZ32-REC1/sub-BUZ32-REC1_ses-contextextinction_ecephys.nwb: OK
+2026-12-15 02:23:50,952 [    INFO] [21/179] sub-BUZ32-REC1/sub-BUZ32-REC1_ses-conditioning_ecephys.nwb: OK
+2026-12-15 02:23:51,127 [    INFO] [22/179] sub-RErec10/sub-RErec10_ses-extinction.nwb: OK
+2026-12-15 02:23:51,454 [    INFO] [23/179] sub-RErec10/sub-RErec10_ses-contextextinction_ecephys.nwb: OK
+2026-12-15 02:23:52,337 [    INFO] [24/179] sub-RErec10/sub-RErec10_ses-habituation_ecephys.nwb: OK
+2026-12-15 02:23:52,751 [    INFO] [25/179] sub-BUZ32-REC1/sub-BUZ32-REC1_ses-habituation_ecephys.nwb: OK
+2026-12-15 02:23:52,801 [    INFO] [26/179] sub-RErec10/sub-RErec10_ses-retrieval_ecephys.nwb: OK
+2026-12-15 02:23:52,915 [    INFO] [27/179] sub-RErec10/sub-RErec10_ses-conditioning_ecephys.nwb: OK
+2026-12-15 02:23:53,013 [    INFO] [28/179] sub-MT10/sub-MT10_ses-habituation_ecephys.nwb: OK
+2026-12-15 02:23:53,219 [    INFO] [29/179] sub-RErec10/sub-RErec10_ses-contextextinctionretrieval_ecephys.nwb: OK
+2026-12-15 02:23:53,806 [    INFO] [30/179] sub-MT10/sub-MT10_ses-extinction_ecephys.nwb: OK
+2026-12-15 02:23:54,856 [    INFO] [31/179] sub-MT10/sub-MT10_ses-contextextinction.nwb: OK
+2026-12-15 02:23:55,011 [    INFO] [32/179] sub-MT10/sub-MT10_ses-retrieval_ecephys.nwb: OK
+2026-12-15 02:23:55,102 [    INFO] [33/179] sub-MT10/sub-MT10_ses-conditioning_ecephys.nwb: OK
+2026-12-15 02:23:55,512 [    INFO] [34/179] sub-MT2/sub-MT2_ses-habituation_ecephys.nwb: OK
+2026-12-15 02:23:55,513 [    INFO] [35/179] sub-MT2/sub-MT2_ses-contextextinction.nwb: OK
+2026-12-15 02:23:55,563 [    INFO] [36/179] sub-MT10/sub-MT10_ses-contextextinctionretrieval_ecephys.nwb: OK
+2026-12-15 02:23:55,754 [    INFO] [37/179] sub-MT2/sub-MT2_ses-contextextinctionretrieval_ecephys.nwb: OK
+2026-12-15 02:23:56,208 [    INFO] [38/179] sub-MT2/sub-MT2_ses-extinction_ecephys.nwb: OK
+2026-12-15 02:23:56,969 [    INFO] [39/179] sub-MT2/sub-MT2_ses-conditioning_ecephys.nwb: OK
+2026-12-15 02:23:57,334 [    INFO] [40/179] sub-MT2/sub-MT2_ses-retrieval_ecephys.nwb: OK
+2026-12-15 02:23:57,485 [    INFO] [41/179] sub-SP6/sub-SP6_ses-conditioning.nwb: OK
+2026-12-15 02:23:57,519 [    INFO] [42/179] sub-SP6/sub-SP6_ses-contextextinction.nwb: OK
+2026-12-15 02:23:57,697 [    INFO] [43/179] sub-SP6/sub-SP6_ses-retrieval.nwb: OK
+2026-12-15 02:23:57,885 [    INFO] [44/179] sub-SP6/sub-SP6_ses-habituation.nwb: OK
+2026-12-15 02:23:57,971 [    INFO] [45/179] sub-SP6/sub-SP6_ses-contextextinctionretrieval.nwb: OK
+2026-12-15 02:23:58,426 [    INFO] [46/179] sub-SP6/sub-SP6_ses-extinction.nwb: OK
+2026-12-15 02:23:59,163 [    INFO] [47/179] sub-RErec1/sub-RErec1_ses-extinction_ecephys.nwb: OK
+2026-12-15 02:23:59,476 [    INFO] [48/179] sub-SP2/sub-SP2_ses-conditioning.nwb: OK
+2026-12-15 02:23:59,589 [    INFO] [49/179] sub-SP2/sub-SP2_ses-contextextinction.nwb: OK
+2026-12-15 02:23:59,963 [    INFO] [50/179] sub-SP2/sub-SP2_ses-habituation.nwb: OK
+2026-12-15 02:24:00,084 [    INFO] [51/179] sub-SP2/sub-SP2_ses-contextextinctionretrieval.nwb: OK
+2026-12-15 02:24:00,084 [    INFO] [52/179] sub-SP2/sub-SP2_ses-retrieval.nwb: OK
+2026-12-15 02:24:00,487 [    INFO] [53/179] sub-MT3/sub-MT3_ses-habituation_ecephys.nwb: OK
+2026-12-15 02:24:00,944 [    INFO] [54/179] sub-SP2/sub-SP2_ses-extinction.nwb: OK
+2026-12-15 02:24:01,362 [    INFO] [55/179] sub-MT3/sub-MT3_ses-retrieval_ecephys.nwb: OK
+2026-12-15 02:24:01,671 [    INFO] [56/179] sub-MT3/sub-MT3_ses-contextextinctionretrieval_ecephys.nwb: OK
+2026-12-15 02:24:01,745 [    INFO] [57/179] sub-MT3/sub-MT3_ses-extinction_ecephys.nwb: OK
+2026-12-15 02:24:02,114 [    INFO] [58/179] sub-MT3/sub-MT3_ses-contextextinction.nwb: OK
+2026-12-15 02:24:02,993 [    INFO] [59/179] sub-MT3/sub-MT3_ses-conditioning_ecephys.nwb: OK
+2026-12-15 02:24:03,216 [    INFO] [60/179] sub-FP-MT7/sub-FP-MT7_ses-contextextinction.nwb: OK
+2026-12-15 02:24:03,232 [    INFO] [61/179] sub-FP-MT7/sub-FP-MT7_ses-extinction.nwb: OK
+2026-12-15 02:24:03,502 [    INFO] [62/179] sub-FP-MT7/sub-FP-MT7_ses-habituation.nwb: OK
+2026-12-15 02:24:03,752 [    INFO] [63/179] sub-FP-MT7/sub-FP-MT7_ses-retrieval.nwb: OK
+2026-12-15 02:24:03,911 [    INFO] [64/179] sub-RErec/sub-RErec_ses-conditioning.nwb: 3 issues
+2026-12-15 02:24:03,914 [    INFO] [65/179] sub-RErec/sub-RErec_ses-retrieval_ecephys.nwb: OK
+2026-12-15 02:24:05,411 [    INFO] [66/179] sub-RErec/sub-RErec_ses-contextextinction_ecephys.nwb: OK
+2026-12-15 02:24:05,422 [    INFO] [67/179] sub-RErec/sub-RErec_ses-habituation_ecephys.nwb: 1 issue
+2026-12-15 02:24:05,523 [    INFO] [68/179] sub-RErec/sub-RErec_ses-extinction_ecephys.nwb: OK
+2026-12-15 02:24:05,746 [    INFO] [69/179] sub-RErec/sub-RErec_ses-contextextinctionretrieval_ecephys.nwb: OK
+2026-12-15 02:24:06,018 [    INFO] [70/179] sub-MT8/sub-MT8_ses-contextextinctionretrieval_ecephys.nwb: OK
+2026-12-15 02:24:06,054 [    INFO] [71/179] sub-MT8/sub-MT8_ses-contextextinction.nwb: OK
+2026-12-15 02:24:06,077 [    INFO] [72/179] sub-MT8/sub-MT8_ses-habituation_ecephys.nwb: OK
+2026-12-15 02:24:07,697 [    INFO] [73/179] sub-SP3/sub-SP3_ses-contextextinction.nwb: OK
+2026-12-15 02:24:07,859 [    INFO] [74/179] sub-SP3/sub-SP3_ses-habituation.nwb: OK
+2026-12-15 02:24:07,901 [    INFO] [75/179] sub-SP3/sub-SP3_ses-conditioning.nwb: OK
+2026-12-15 02:24:08,242 [    INFO] [76/179] sub-MT8/sub-MT8_ses-extinction_ecephys.nwb: OK
+2026-12-15 02:24:08,769 [    INFO] [77/179] sub-MT8/sub-MT8_ses-retrieval_ecephys.nwb: OK
+2026-12-15 02:24:09,793 [    INFO] [78/179] sub-SP3/sub-SP3_ses-contextextinctionretrieval.nwb: OK
+2026-12-15 02:24:09,844 [    INFO] [79/179] sub-SP3/sub-SP3_ses-retrieval.nwb: OK
+2026-12-15 02:24:09,870 [    INFO] [80/179] sub-SP3/sub-SP3_ses-extinction.nwb: OK
+2026-12-15 02:24:10,715 [    INFO] [81/179] sub-BUZ32-REC3/sub-BUZ32-REC3_ses-conditioning_ecephys.nwb: OK
+2026-12-15 02:24:10,868 [    INFO] [82/179] sub-MT8/sub-MT8_ses-conditioning_ecephys.nwb: 3 issues
+2026-12-15 02:24:12,434 [    INFO] [83/179] sub-BUZ32-REC3/sub-BUZ32-REC3_ses-extinction.nwb: OK
+2026-12-15 02:24:13,105 [    INFO] [84/179] sub-BUZ32-REC3/sub-BUZ32-REC3_ses-contextextinctionretrieval_ecephys.nwb: OK
+2026-12-15 02:24:13,166 [    INFO] [85/179] sub-MT7/sub-MT7_ses-contextextinction.nwb: OK
+2026-12-15 02:24:13,526 [    INFO] [86/179] sub-MT7/sub-MT7_ses-contextextinctionretrieval_ecephys.nwb: OK
+2026-12-15 02:24:13,802 [    INFO] [87/179] sub-MT7/sub-MT7_ses-habituation_ecephys.nwb: OK
+2026-12-15 02:24:13,846 [    INFO] [88/179] sub-BUZ32-REC3/sub-BUZ32-REC3_ses-contextextinction_ecephys.nwb: OK
+2026-12-15 02:24:13,882 [    INFO] [89/179] sub-BUZ32-REC3/sub-BUZ32-REC3_ses-habituation_ecephys.nwb: OK
+2026-12-15 02:24:14,546 [    INFO] [90/179] sub-BUZ32-REC3/sub-BUZ32-REC3_ses-retrieval_ecephys.nwb: OK
+2026-12-15 02:24:14,655 [    INFO] [91/179] sub-MT7/sub-MT7_ses-extinction_ecephys.nwb: OK
+2026-12-15 02:24:15,237 [    INFO] [92/179] sub-MT7/sub-MT7_ses-retrieval_ecephys.nwb: OK
+2026-12-15 02:24:15,294 [    INFO] [93/179] sub-MT7/sub-MT7_ses-conditioning_ecephys.nwb: OK
+2026-12-15 02:24:16,738 [    INFO] [94/179] sub-RErec8/sub-RErec8_ses-retrieval_ecephys.nwb: OK
+2026-12-15 02:24:17,066 [    INFO] [95/179] sub-RErec8/sub-RErec8_ses-contextextinctionretrieval_ecephys.nwb: OK
+2026-12-15 02:24:17,157 [    INFO] [96/179] sub-MT6/sub-MT6_ses-habituation_ecephys.nwb: OK
+2026-12-15 02:24:17,190 [    INFO] [97/179] sub-RErec8/sub-RErec8_ses-habituation_ecephys.nwb: OK
+2026-12-15 02:24:17,496 [    INFO] [98/179] sub-RErec8/sub-RErec8_ses-conditioning_ecephys.nwb: OK
+2026-12-15 02:24:17,743 [    INFO] [99/179] sub-MT6/sub-MT6_ses-extinction_ecephys.nwb: OK
+2026-12-15 02:24:18,480 [    INFO] [100/179] sub-MT6/sub-MT6_ses-conditioning_ecephys.nwb: OK
+2026-12-15 02:24:19,151 [    INFO] [101/179] sub-RErec8/sub-RErec8_ses-extinction.nwb: OK
+2026-12-15 02:24:20,392 [    INFO] [102/179] sub-RErec8/sub-RErec8_ses-contextextinction_ecephys.nwb: OK
+2026-12-15 02:24:20,557 [    INFO] [103/179] sub-MT6/sub-MT6_ses-contextextinction.nwb: OK
+2026-12-15 02:24:21,180 [    INFO] [104/179] sub-MT6/sub-MT6_ses-contextextinctionretrieval_ecephys.nwb: OK
+2026-12-15 02:24:22,358 [    INFO] [105/179] sub-MT6/sub-MT6_ses-retrieval_ecephys.nwb: OK
+2026-12-15 02:24:22,549 [    INFO] [106/179] sub-RErec4/sub-RErec4_ses-conditioning.nwb: OK
+2026-12-15 02:24:22,782 [    INFO] [107/179] sub-RErec4/sub-RErec4_ses-habituation_ecephys.nwb: OK
+2026-12-15 02:24:22,835 [    INFO] [108/179] sub-RErec4/sub-RErec4_ses-retrieval_ecephys.nwb: OK
+2026-12-15 02:24:23,036 [    INFO] [109/179] sub-RErec4/sub-RErec4_ses-extinction.nwb: OK
+2026-12-15 02:24:23,052 [    INFO] [110/179] sub-RErec4/sub-RErec4_ses-contextextinction_ecephys.nwb: OK
+2026-12-15 02:24:23,256 [    INFO] [111/179] sub-SP5/sub-SP5_ses-retrieval.nwb: OK
+2026-12-15 02:24:23,360 [    INFO] [112/179] sub-RErec4/sub-RErec4_ses-contextextinctionretrieval_ecephys.nwb: OK
+2026-12-15 02:24:24,363 [    INFO] [113/179] sub-SP5/sub-SP5_ses-conditioning.nwb: OK
+2026-12-15 02:24:24,619 [    INFO] [114/179] sub-SP5/sub-SP5_ses-contextextinctionretrieval.nwb: OK
+2026-12-15 02:24:24,996 [    INFO] [115/179] sub-SP5/sub-SP5_ses-habituation.nwb: OK
+2026-12-15 02:24:25,283 [    INFO] [116/179] sub-SP5/sub-SP5_ses-extinction.nwb: OK
+2026-12-15 02:24:25,357 [    INFO] [117/179] sub-RErec7/sub-RErec7_ses-extinction.nwb: OK
+2026-12-15 02:24:25,400 [    INFO] [118/179] sub-SP5/sub-SP5_ses-contextextinction.nwb: OK
+2026-12-15 02:24:25,591 [    INFO] [119/179] sub-RErec7/sub-RErec7_ses-conditioning_ecephys.nwb: OK
+2026-12-15 02:24:25,783 [    INFO] [120/179] sub-RErec7/sub-RErec7_ses-habituation_ecephys.nwb: OK
+2026-12-15 02:24:26,858 [    INFO] [121/179] sub-RErec7/sub-RErec7_ses-retrieval_ecephys.nwb: OK
+2026-12-15 02:24:26,903 [    INFO] [122/179] sub-RErec7/sub-RErec7_ses-contextextinctionretrieval_ecephys.nwb: OK
+2026-12-15 02:24:27,164 [    INFO] [123/179] sub-RErec7/sub-RErec7_ses-contextextinction_ecephys.nwb: OK
+2026-12-15 02:24:27,551 [    INFO] [124/179] sub-RErec5/sub-RErec5_ses-habituation_ecephys.nwb: OK
+2026-12-15 02:24:27,840 [    INFO] [125/179] sub-RErec5/sub-RErec5_ses-retrieval_ecephys.nwb: OK
+2026-12-15 02:24:28,052 [    INFO] [126/179] sub-RErec5/sub-RErec5_ses-contextextinction_ecephys.nwb: OK
+2026-12-15 02:24:28,176 [    INFO] [127/179] sub-RErec5/sub-RErec5_ses-conditioning_ecephys.nwb: 1 issue
+2026-12-15 02:24:29,100 [    INFO] [128/179] sub-RErec5/sub-RErec5_ses-contextextinctionretrieval_ecephys.nwb: OK
+2026-12-15 02:24:29,255 [    INFO] [129/179] sub-RErec5/sub-RErec5_ses-extinction.nwb: OK
+2026-12-15 02:24:29,301 [    INFO] [130/179] sub-MT9/sub-MT9_ses-contextextinctionretrieval_ecephys.nwb: OK
+2026-12-15 02:24:29,617 [    INFO] [131/179] sub-MT9/sub-MT9_ses-retrieval_ecephys.nwb: OK
+2026-12-15 02:24:30,284 [    INFO] [132/179] sub-MT9/sub-MT9_ses-extinction_ecephys.nwb: OK
+2026-12-15 02:24:30,292 [    INFO] [133/179] sub-MT9/sub-MT9_ses-contextextinction_ecephys.nwb: OK
+2026-12-15 02:24:30,368 [    INFO] [134/179] sub-MT9/sub-MT9_ses-habituation_ecephys.nwb: OK
+2026-12-15 02:24:30,797 [    INFO] [135/179] sub-MT9/sub-MT9_ses-conditioning_ecephys.nwb: 2 issues
+2026-12-15 02:24:31,272 [    INFO] [136/179] sub-FP-MT3/sub-FP-MT3_ses-habituation.nwb: OK
+2026-12-15 02:24:31,558 [    INFO] [137/179] sub-FP-MT3/sub-FP-MT3_ses-extinction.nwb: OK
+2026-12-15 02:24:32,320 [    INFO] [138/179] sub-FP-MT3/sub-FP-MT3_ses-conditioning.nwb: OK
+2026-12-15 02:24:32,425 [    INFO] [139/179] sub-FP-MT3/sub-FP-MT3_ses-retrieval.nwb: OK
+2026-12-15 02:24:32,440 [    INFO] [140/179] sub-FP-MT3/sub-FP-MT3_ses-contextextinction.nwb: OK
+2026-12-15 02:24:32,492 [    INFO] [141/179] sub-FP-MT3/sub-FP-MT3_ses-contextextinctionretrieval.nwb: OK
+2026-12-15 02:24:32,520 [    INFO] [142/179] sub-MT5/sub-MT5_ses-conditioning_ecephys.nwb: OK
+2026-12-15 02:24:32,817 [    INFO] [143/179] sub-MT5/sub-MT5_ses-retrieval_ecephys.nwb: OK
+2026-12-15 02:24:33,725 [    INFO] [144/179] sub-MT5/sub-MT5_ses-contextextinctionretrieval_ecephys.nwb: OK
+2026-12-15 02:24:34,422 [    INFO] [145/179] sub-MT5/sub-MT5_ses-habituation_ecephys.nwb: OK
+2026-12-15 02:24:34,720 [    INFO] [146/179] sub-MT5/sub-MT5_ses-extinction_ecephys.nwb: OK
+2026-12-15 02:24:34,730 [    INFO] [147/179] sub-RErec11/sub-RErec11_ses-conditioning_ecephys.nwb: OK
+2026-12-15 02:24:35,409 [    INFO] [148/179] sub-RErec11/sub-RErec11_ses-extinction.nwb: OK
+2026-12-15 02:24:35,563 [    INFO] [149/179] sub-RErec11/sub-RErec11_ses-habituation_ecephys.nwb: OK
+2026-12-15 02:24:35,691 [    INFO] [150/179] sub-RErec11/sub-RErec11_ses-retrieval_ecephys.nwb: OK
+2026-12-15 02:24:35,933 [    INFO] [151/179] sub-RErec11/sub-RErec11_ses-contextextinction_ecephys.nwb: OK
+2026-12-15 02:24:36,207 [    INFO] [152/179] sub-MT5/sub-MT5_ses-contextextinction.nwb: OK
+2026-12-15 02:24:36,337 [    INFO] [153/179] sub-RErec11/sub-RErec11_ses-contextextinctionretrieval_ecephys.nwb: OK
+2026-12-15 02:24:36,347 [    INFO] [154/179] sub-MT1/sub-MT1_ses-retrieval_ecephys.nwb: OK
+2026-12-15 02:24:37,863 [    INFO] [155/179] sub-MT1/sub-MT1_ses-contextextinction.nwb: OK
+2026-12-15 02:24:38,507 [    INFO] [156/179] sub-MT1/sub-MT1_ses-contextextinctionretrieval_ecephys.nwb: OK
+2026-12-15 02:24:38,513 [    INFO] [157/179] sub-MT1/sub-MT1_ses-conditioning_ecephys.nwb: OK
+2026-12-15 02:24:38,562 [    INFO] [158/179] sub-SP4/sub-SP4_ses-conditioning.nwb: OK
+2026-12-15 02:24:38,728 [    INFO] [159/179] sub-SP4/sub-SP4_ses-retrieval.nwb: OK
+2026-12-15 02:24:38,921 [    INFO] [160/179] sub-SP4/sub-SP4_ses-contextextinctionretrieval.nwb: OK
+2026-12-15 02:24:39,107 [    INFO] [161/179] sub-SP4/sub-SP4_ses-contextextinction.nwb: OK
+2026-12-15 02:24:39,666 [    INFO] [162/179] sub-SP4/sub-SP4_ses-habituation.nwb: OK
+2026-12-15 02:24:40,461 [    INFO] [163/179] sub-MT4/sub-MT4_ses-contextextinction.nwb: OK
+2026-12-15 02:24:40,498 [    INFO] [164/179] sub-MT4/sub-MT4_ses-contextextinctionretrieval_ecephys.nwb: OK
+2026-12-15 02:24:40,645 [    INFO] [165/179] sub-MT4/sub-MT4_ses-retrieval_ecephys.nwb: OK
+2026-12-15 02:24:40,752 [    INFO] [166/179] sub-MT4/sub-MT4_ses-extinction_ecephys.nwb: OK
+2026-12-15 02:24:40,826 [    INFO] [167/179] sub-MT4/sub-MT4_ses-conditioning_ecephys.nwb: OK
+2026-12-15 02:24:40,896 [    INFO] [168/179] sub-MT4/sub-MT4_ses-habituation_ecephys.nwb: OK
+2026-12-15 02:24:41,303 [    INFO] [169/179] sub-SP4/sub-SP4_ses-extinction.nwb: OK
+2026-12-15 02:24:43,576 [    INFO] [170/179] sub-RErec6/sub-RErec6_ses-conditioning_ecephys.nwb: 4 issues
+2026-12-15 02:24:43,675 [    INFO] [171/179] sub-RErec6/sub-RErec6_ses-contextextinctionretrieval_ecephys.nwb: OK
+2026-12-15 02:24:43,797 [    INFO] [172/179] sub-RErec6/sub-RErec6_ses-extinction.nwb: OK
+2026-12-15 02:24:43,819 [    INFO] [173/179] sub-RErec6/sub-RErec6_ses-retrieval_ecephys.nwb: 3 issues
+2026-12-15 02:24:43,930 [    INFO] [174/179] sub-RErec6/sub-RErec6_ses-contextextinction_ecephys.nwb: OK
+2026-12-15 02:24:44,027 [    INFO] [175/179] sub-RErec6/sub-RErec6_ses-habituation_ecephys.nwb: OK
+2026-12-15 02:24:44,100 [    INFO] [176/179] sub-FP-MT8/sub-FP-MT8_ses-contextextinction.nwb: OK
+2026-12-15 02:24:44,183 [    INFO] [177/179] sub-FP-MT8/sub-FP-MT8_ses-extinction.nwb: OK
+2026-12-15 02:24:45,190 [    INFO] [178/179] sub-FP-MT8/sub-FP-MT8_ses-habituation.nwb: OK
+2026-12-15 02:24:45,277 [    INFO] [179/179] sub-FP-MT8/sub-FP-MT8_ses-retrieval.nwb: OK
+2026-12-15 02:24:46,723 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 199
+By severity:
+  WARNING: 20
+  INFO: 179
+By validator:
+  dandi: 179
+  nwbinspector: 20
+By standard:
+  DANDI-LAYOUT: 179
+  N/A: 20
+2026-12-15 02:24:46,724 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.15-02.23.32Z-3911.log
+2026-12-15 02:24:47,418 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.15-02.24.47Z-43699.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
