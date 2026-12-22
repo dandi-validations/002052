@@ -1,0 +1,468 @@
+INFO:    Downloading oras image
+[INFO] Copying local file /home/runner/.cache/dandi-validations/images/dandi-validation_d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1.sif to /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/code/envs/dandi-validation/image 
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 2)
+  save (ok: 1)
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+containers_add(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/code/envs/dandi-validation/image (file)
+action summary:
+  add (ok: 2)
+  containers_add (ok: 1)
+  save (ok: 1)
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+INFO:    Cleaning up image...
+2026-12-22T14:35:55+0000 [INFO    ] con-duct: python-dotenv not installed, skipping .env file loading
+2026-12-22T14:35:55+0000 [INFO    ] con-duct: duct 0.23.0 is executing "datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4: dandi validate (streaming) of Dandiset 002052 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/002052 --output ./derivatives bash './code/run.sh' '.' '002052' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/002052/draft/dandiset.yaml?versionId=zu6UBlHYPE1pseHHHmfODwy9tlfauDme'"...
+2026-12-22T14:35:55+0000 [INFO    ] con-duct: Log files will be written to ./logs/duct_
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+=== dandi-validation image ===
+{
+  "validator_versions": {
+    "dandi": "0.82.0+28.gbec91fa4",
+    "dandischema": "0.14.0",
+    "nwbinspector": "0.7.2",
+    "pynwb": "4.2.0",
+    "hdmf": "6.3.0",
+    "bids-validator-deno": "3.1.1"
+  },
+  "tool_versions": {
+    "datalad": "1.8.0",
+    "datalad-container": "1.2.6",
+    "datalad-fuse": "0.7.0+14.ge480cd8",
+    "remfile": "0.1.15",
+    "con-duct": "0.23.0",
+    "bidsschematools": "1.2.7"
+  },
+  "git": "git version 2.56.0",
+  "git_annex": "10.20260717-g0c917920c80ab1e8cc3d8f5886537708949e1659"
+}
+=== Minting the DataLad dataset of Dandiset 002052 from its S3 manifest ===
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-MT10/sub-MT10_ses-habituation_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-MT2/sub-MT2_ses-habituation_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-MT3/sub-MT3_ses-habituation_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-MT4/sub-MT4_ses-habituation_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-MT5/sub-MT5_ses-habituation_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-MT6/sub-MT6_ses-habituation_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-BUZ32-REC1/sub-BUZ32-REC1_ses-habituation_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-MT7/sub-MT7_ses-habituation_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-MT8/sub-MT8_ses-habituation_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-BUZ32-REC3/sub-BUZ32-REC3_ses-habituation_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-RErec/sub-RErec_ses-habituation_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-MT9/sub-MT9_ses-habituation_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-BUZ32-REC4/sub-BUZ32-REC4_ses-habituation_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-RErec10/sub-RErec10_ses-habituation_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-RErec11/sub-RErec11_ses-habituation_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-RErec5/sub-RErec5_ses-habituation_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-RErec4/sub-RErec4_ses-habituation_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-RErec6/sub-RErec6_ses-habituation_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-RErec7/sub-RErec7_ses-habituation_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-RErec8/sub-RErec8_ses-habituation_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-MT1/sub-MT1_ses-conditioning_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-MT10/sub-MT10_ses-conditioning_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-MT2/sub-MT2_ses-conditioning_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-MT3/sub-MT3_ses-conditioning_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-MT4/sub-MT4_ses-conditioning_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-MT5/sub-MT5_ses-conditioning_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-MT7/sub-MT7_ses-conditioning_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-BUZ32-REC3/sub-BUZ32-REC3_ses-conditioning_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-BUZ32-REC1/sub-BUZ32-REC1_ses-conditioning_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-MT8/sub-MT8_ses-conditioning_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-MT6/sub-MT6_ses-conditioning_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-RErec/sub-RErec_ses-conditioning.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-RErec10/sub-RErec10_ses-conditioning_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-MT9/sub-MT9_ses-conditioning_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-BUZ32-REC4/sub-BUZ32-REC4_ses-conditioning_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-RErec11/sub-RErec11_ses-conditioning_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-RErec3/sub-RErec3_ses-conditioning.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-RErec4/sub-RErec4_ses-conditioning.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-RErec6/sub-RErec6_ses-conditioning_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-RErec5/sub-RErec5_ses-conditioning_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-RErec7/sub-RErec7_ses-conditioning_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-RErec8/sub-RErec8_ses-conditioning_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-BUZ32-REC3/sub-BUZ32-REC3_ses-extinction.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-BUZ32-REC1/sub-BUZ32-REC1_ses-extinction.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-BUZ32-REC4/sub-BUZ32-REC4_ses-extinction.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-MT2/sub-MT2_ses-extinction_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-MT3/sub-MT3_ses-extinction_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-MT4/sub-MT4_ses-extinction_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-MT5/sub-MT5_ses-extinction_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-MT6/sub-MT6_ses-extinction_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-MT8/sub-MT8_ses-extinction_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-MT7/sub-MT7_ses-extinction_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-MT9/sub-MT9_ses-extinction_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-RErec/sub-RErec_ses-extinction_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-RErec10/sub-RErec10_ses-extinction.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-RErec11/sub-RErec11_ses-extinction.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-RErec3/sub-RErec3_ses-extinction.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-RErec1/sub-RErec1_ses-extinction_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-RErec4/sub-RErec4_ses-extinction.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-RErec5/sub-RErec5_ses-extinction.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-RErec7/sub-RErec7_ses-extinction.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-RErec6/sub-RErec6_ses-extinction.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-RErec8/sub-RErec8_ses-extinction.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-MT10/sub-MT10_ses-extinction_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-MT1/sub-MT1_ses-retrieval_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-MT10/sub-MT10_ses-retrieval_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-MT2/sub-MT2_ses-retrieval_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-MT3/sub-MT3_ses-retrieval_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-MT4/sub-MT4_ses-retrieval_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-MT5/sub-MT5_ses-retrieval_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-MT6/sub-MT6_ses-retrieval_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-MT8/sub-MT8_ses-retrieval_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-BUZ32-REC3/sub-BUZ32-REC3_ses-retrieval_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-MT7/sub-MT7_ses-retrieval_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-BUZ32-REC4/sub-BUZ32-REC4_ses-retrieval_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-MT9/sub-MT9_ses-retrieval_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-RErec/sub-RErec_ses-retrieval_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-RErec10/sub-RErec10_ses-retrieval_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-RErec11/sub-RErec11_ses-retrieval_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-RErec3/sub-RErec3_ses-retrieval_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-RErec4/sub-RErec4_ses-retrieval_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-RErec5/sub-RErec5_ses-retrieval_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-RErec7/sub-RErec7_ses-retrieval_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-RErec8/sub-RErec8_ses-retrieval_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-RErec6/sub-RErec6_ses-retrieval_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-MT10/sub-MT10_ses-contextextinction.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-MT1/sub-MT1_ses-contextextinction.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-BUZ32-REC4/sub-BUZ32-REC4_ses-contextextinction_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-BUZ32-REC1/sub-BUZ32-REC1_ses-contextextinction_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-MT2/sub-MT2_ses-contextextinction.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-MT3/sub-MT3_ses-contextextinction.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-BUZ32-REC3/sub-BUZ32-REC3_ses-contextextinction_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-MT4/sub-MT4_ses-contextextinction.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-MT5/sub-MT5_ses-contextextinction.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-MT6/sub-MT6_ses-contextextinction.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-MT7/sub-MT7_ses-contextextinction.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-MT8/sub-MT8_ses-contextextinction.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-MT9/sub-MT9_ses-contextextinction_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-RErec/sub-RErec_ses-contextextinction_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-RErec10/sub-RErec10_ses-contextextinction_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-RErec11/sub-RErec11_ses-contextextinction_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-RErec3/sub-RErec3_ses-contextextinction_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-RErec5/sub-RErec5_ses-contextextinction_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-RErec4/sub-RErec4_ses-contextextinction_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-RErec6/sub-RErec6_ses-contextextinction_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-RErec7/sub-RErec7_ses-contextextinction_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-RErec8/sub-RErec8_ses-contextextinction_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-MT1/sub-MT1_ses-contextextinctionretrieval_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-MT10/sub-MT10_ses-contextextinctionretrieval_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-BUZ32-REC3/sub-BUZ32-REC3_ses-contextextinctionretrieval_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-BUZ32-REC1/sub-BUZ32-REC1_ses-contextextinctionretrieval_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-BUZ32-REC4/sub-BUZ32-REC4_ses-contextextinctionretrieval_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-MT2/sub-MT2_ses-contextextinctionretrieval_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-MT3/sub-MT3_ses-contextextinctionretrieval_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-MT4/sub-MT4_ses-contextextinctionretrieval_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-MT5/sub-MT5_ses-contextextinctionretrieval_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-MT6/sub-MT6_ses-contextextinctionretrieval_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-MT7/sub-MT7_ses-contextextinctionretrieval_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-MT8/sub-MT8_ses-contextextinctionretrieval_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-MT9/sub-MT9_ses-contextextinctionretrieval_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-RErec/sub-RErec_ses-contextextinctionretrieval_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-RErec10/sub-RErec10_ses-contextextinctionretrieval_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-RErec11/sub-RErec11_ses-contextextinctionretrieval_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-RErec3/sub-RErec3_ses-contextextinctionretrieval_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-RErec4/sub-RErec4_ses-contextextinctionretrieval_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-RErec5/sub-RErec5_ses-contextextinctionretrieval_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-RErec6/sub-RErec6_ses-contextextinctionretrieval_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-RErec7/sub-RErec7_ses-contextextinctionretrieval_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-RErec8/sub-RErec8_ses-contextextinctionretrieval_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-SP1/sub-SP1_ses-habituation.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-FP-MT7/sub-FP-MT7_ses-habituation.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-SP2/sub-SP2_ses-habituation.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-FP-MT3/sub-FP-MT3_ses-habituation.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-FP-MT8/sub-FP-MT8_ses-habituation.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-SP3/sub-SP3_ses-habituation.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-SP4/sub-SP4_ses-habituation.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-SP6/sub-SP6_ses-habituation.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-SP5/sub-SP5_ses-habituation.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-SP3/sub-SP3_ses-conditioning.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-SP1/sub-SP1_ses-conditioning.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-SP2/sub-SP2_ses-conditioning.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-FP-MT3/sub-FP-MT3_ses-conditioning.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-SP4/sub-SP4_ses-conditioning.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-SP5/sub-SP5_ses-conditioning.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-SP6/sub-SP6_ses-conditioning.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-SP1/sub-SP1_ses-retrieval.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-FP-MT7/sub-FP-MT7_ses-retrieval.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-SP2/sub-SP2_ses-retrieval.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-FP-MT3/sub-FP-MT3_ses-retrieval.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-FP-MT8/sub-FP-MT8_ses-retrieval.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-SP3/sub-SP3_ses-retrieval.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-SP4/sub-SP4_ses-retrieval.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-SP6/sub-SP6_ses-retrieval.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-SP5/sub-SP5_ses-retrieval.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-SP1/sub-SP1_ses-extinction.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-FP-MT3/sub-FP-MT3_ses-extinction.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-FP-MT8/sub-FP-MT8_ses-extinction.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-SP2/sub-SP2_ses-extinction.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-FP-MT7/sub-FP-MT7_ses-extinction.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-SP3/sub-SP3_ses-extinction.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-SP4/sub-SP4_ses-extinction.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-SP5/sub-SP5_ses-extinction.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-SP6/sub-SP6_ses-extinction.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-FP-MT3/sub-FP-MT3_ses-contextextinction.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-FP-MT8/sub-FP-MT8_ses-contextextinction.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-FP-MT7/sub-FP-MT7_ses-contextextinction.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-SP2/sub-SP2_ses-contextextinction.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-SP1/sub-SP1_ses-contextextinction.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-SP3/sub-SP3_ses-contextextinction.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-SP4/sub-SP4_ses-contextextinction.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-SP6/sub-SP6_ses-contextextinction.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-SP5/sub-SP5_ses-contextextinction.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-SP3/sub-SP3_ses-contextextinctionretrieval.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-SP1/sub-SP1_ses-contextextinctionretrieval.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-FP-MT3/sub-FP-MT3_ses-contextextinctionretrieval.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-SP2/sub-SP2_ses-contextextinctionretrieval.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-SP4/sub-SP4_ses-contextextinctionretrieval.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-SP5/sub-SP5_ses-contextextinctionretrieval.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/002052/sub-SP6/sub-SP6_ses-contextextinctionretrieval.nwb (file) [registered URL]
+action summary:
+  fromkey (ok: 179)
+Registered 179 of 179 files with their S3 URLs (none downloaded).
+=== Validating Dandiset 002052 (--missing-file-content=stream, -J 8) ===
+2026-12-22 14:36:02,275 [    INFO] Validating 179 files
+2026-12-22 14:36:11,205 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-22 14:36:11,564 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-22 14:36:11,768 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-22 14:36:12,132 [    INFO] [1/179] sub-MT2/sub-MT2_ses-conditioning_ecephys.nwb: OK
+2026-12-22 14:36:12,349 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-22 14:36:12,480 [    INFO] [2/179] sub-MT2/sub-MT2_ses-retrieval_ecephys.nwb: OK
+2026-12-22 14:36:12,699 [    INFO] [3/179] sub-MT2/sub-MT2_ses-habituation_ecephys.nwb: OK
+2026-12-22 14:36:12,726 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-22 14:36:12,811 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-22 14:36:12,852 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-22 14:36:12,921 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-22 14:36:13,369 [    INFO] [4/179] sub-MT2/sub-MT2_ses-contextextinction.nwb: OK
+2026-12-22 14:36:13,741 [    INFO] [5/179] sub-MT2/sub-MT2_ses-contextextinctionretrieval_ecephys.nwb: OK
+2026-12-22 14:36:13,818 [    INFO] [6/179] sub-MT4/sub-MT4_ses-retrieval_ecephys.nwb: OK
+2026-12-22 14:36:13,854 [    INFO] [7/179] sub-MT2/sub-MT2_ses-extinction_ecephys.nwb: OK
+2026-12-22 14:36:13,878 [    INFO] [8/179] sub-MT4/sub-MT4_ses-conditioning_ecephys.nwb: OK
+2026-12-22 14:36:15,274 [    INFO] [9/179] sub-MT4/sub-MT4_ses-contextextinctionretrieval_ecephys.nwb: OK
+2026-12-22 14:36:15,342 [    INFO] [10/179] sub-MT4/sub-MT4_ses-habituation_ecephys.nwb: OK
+2026-12-22 14:36:16,027 [    INFO] [11/179] sub-MT4/sub-MT4_ses-extinction_ecephys.nwb: OK
+2026-12-22 14:36:16,093 [    INFO] [12/179] sub-MT4/sub-MT4_ses-contextextinction.nwb: OK
+2026-12-22 14:36:16,925 [    INFO] [13/179] sub-MT9/sub-MT9_ses-contextextinction_ecephys.nwb: OK
+2026-12-22 14:36:16,975 [    INFO] [14/179] sub-MT9/sub-MT9_ses-habituation_ecephys.nwb: OK
+2026-12-22 14:36:17,472 [    INFO] [15/179] sub-MT9/sub-MT9_ses-conditioning_ecephys.nwb: 2 issues
+2026-12-22 14:36:17,473 [    INFO] [16/179] sub-MT9/sub-MT9_ses-contextextinctionretrieval_ecephys.nwb: OK
+2026-12-22 14:36:18,315 [    INFO] [17/179] sub-MT9/sub-MT9_ses-retrieval_ecephys.nwb: OK
+2026-12-22 14:36:18,626 [    INFO] [18/179] sub-MT9/sub-MT9_ses-extinction_ecephys.nwb: OK
+2026-12-22 14:36:18,869 [    INFO] [19/179] sub-SP5/sub-SP5_ses-retrieval.nwb: OK
+2026-12-22 14:36:19,171 [    INFO] [20/179] sub-SP5/sub-SP5_ses-contextextinctionretrieval.nwb: OK
+2026-12-22 14:36:19,891 [    INFO] [21/179] sub-SP5/sub-SP5_ses-conditioning.nwb: OK
+2026-12-22 14:36:20,212 [    INFO] [22/179] sub-SP5/sub-SP5_ses-contextextinction.nwb: OK
+2026-12-22 14:36:20,240 [    INFO] [23/179] sub-SP5/sub-SP5_ses-habituation.nwb: OK
+2026-12-22 14:36:20,538 [    INFO] [24/179] sub-SP5/sub-SP5_ses-extinction.nwb: OK
+2026-12-22 14:36:21,150 [    INFO] [25/179] sub-RErec3/sub-RErec3_ses-retrieval_ecephys.nwb: OK
+2026-12-22 14:36:21,576 [    INFO] [26/179] sub-RErec3/sub-RErec3_ses-conditioning.nwb: OK
+2026-12-22 14:36:21,709 [    INFO] [27/179] sub-RErec3/sub-RErec3_ses-contextextinctionretrieval_ecephys.nwb: OK
+2026-12-22 14:36:22,255 [    INFO] [28/179] sub-RErec3/sub-RErec3_ses-contextextinction_ecephys.nwb: OK
+2026-12-22 14:36:22,612 [    INFO] [29/179] sub-RErec3/sub-RErec3_ses-extinction.nwb: OK
+2026-12-22 14:36:22,978 [    INFO] [30/179] sub-BUZ32-REC4/sub-BUZ32-REC4_ses-extinction.nwb: OK
+2026-12-22 14:36:23,461 [    INFO] [31/179] sub-BUZ32-REC4/sub-BUZ32-REC4_ses-habituation_ecephys.nwb: OK
+2026-12-22 14:36:24,414 [    INFO] [32/179] sub-BUZ32-REC4/sub-BUZ32-REC4_ses-contextextinctionretrieval_ecephys.nwb: OK
+2026-12-22 14:36:24,662 [    INFO] [33/179] sub-BUZ32-REC4/sub-BUZ32-REC4_ses-contextextinction_ecephys.nwb: OK
+2026-12-22 14:36:25,039 [    INFO] [34/179] sub-SP1/sub-SP1_ses-habituation.nwb: OK
+2026-12-22 14:36:25,063 [    INFO] [35/179] sub-BUZ32-REC4/sub-BUZ32-REC4_ses-conditioning_ecephys.nwb: 3 issues
+2026-12-22 14:36:25,529 [    INFO] [36/179] sub-SP1/sub-SP1_ses-conditioning.nwb: OK
+2026-12-22 14:36:25,628 [    INFO] [37/179] sub-BUZ32-REC4/sub-BUZ32-REC4_ses-retrieval_ecephys.nwb: OK
+2026-12-22 14:36:26,086 [    INFO] [38/179] sub-SP1/sub-SP1_ses-contextextinctionretrieval.nwb: OK
+2026-12-22 14:36:26,335 [    INFO] [39/179] sub-SP1/sub-SP1_ses-retrieval.nwb: OK
+2026-12-22 14:36:27,548 [    INFO] [40/179] sub-SP1/sub-SP1_ses-extinction.nwb: OK
+2026-12-22 14:36:28,799 [    INFO] [41/179] sub-FP-MT8/sub-FP-MT8_ses-retrieval.nwb: OK
+2026-12-22 14:36:29,089 [    INFO] [42/179] sub-FP-MT8/sub-FP-MT8_ses-extinction.nwb: OK
+2026-12-22 14:36:29,115 [    INFO] [43/179] sub-FP-MT8/sub-FP-MT8_ses-habituation.nwb: OK
+2026-12-22 14:36:29,135 [    INFO] [44/179] sub-SP1/sub-SP1_ses-contextextinction.nwb: OK
+2026-12-22 14:36:29,314 [    INFO] [45/179] sub-RErec8/sub-RErec8_ses-extinction.nwb: OK
+2026-12-22 14:36:29,342 [    INFO] [46/179] sub-FP-MT8/sub-FP-MT8_ses-contextextinction.nwb: OK
+2026-12-22 14:36:30,082 [    INFO] [47/179] sub-RErec8/sub-RErec8_ses-contextextinctionretrieval_ecephys.nwb: OK
+2026-12-22 14:36:30,654 [    INFO] [48/179] sub-RErec8/sub-RErec8_ses-habituation_ecephys.nwb: OK
+2026-12-22 14:36:32,193 [    INFO] [49/179] sub-RErec8/sub-RErec8_ses-retrieval_ecephys.nwb: OK
+2026-12-22 14:36:32,217 [    INFO] [50/179] sub-RErec8/sub-RErec8_ses-contextextinction_ecephys.nwb: OK
+2026-12-22 14:36:32,491 [    INFO] [51/179] sub-MT3/sub-MT3_ses-conditioning_ecephys.nwb: OK
+2026-12-22 14:36:32,528 [    INFO] [52/179] sub-RErec8/sub-RErec8_ses-conditioning_ecephys.nwb: OK
+2026-12-22 14:36:32,647 [    INFO] [53/179] sub-MT3/sub-MT3_ses-retrieval_ecephys.nwb: OK
+2026-12-22 14:36:32,717 [    INFO] [54/179] sub-MT3/sub-MT3_ses-contextextinctionretrieval_ecephys.nwb: OK
+2026-12-22 14:36:32,762 [    INFO] [55/179] sub-MT3/sub-MT3_ses-contextextinction.nwb: OK
+2026-12-22 14:36:33,520 [    INFO] [56/179] sub-MT3/sub-MT3_ses-habituation_ecephys.nwb: OK
+2026-12-22 14:36:35,336 [    INFO] [57/179] sub-MT6/sub-MT6_ses-conditioning_ecephys.nwb: OK
+2026-12-22 14:36:35,350 [    INFO] [58/179] sub-MT3/sub-MT3_ses-extinction_ecephys.nwb: OK
+2026-12-22 14:36:35,468 [    INFO] [59/179] sub-MT6/sub-MT6_ses-contextextinction.nwb: OK
+2026-12-22 14:36:35,572 [    INFO] [60/179] sub-MT6/sub-MT6_ses-retrieval_ecephys.nwb: OK
+2026-12-22 14:36:35,634 [    INFO] [61/179] sub-MT6/sub-MT6_ses-habituation_ecephys.nwb: OK
+2026-12-22 14:36:36,030 [    INFO] [62/179] sub-MT6/sub-MT6_ses-extinction_ecephys.nwb: OK
+2026-12-22 14:36:36,213 [    INFO] [63/179] sub-MT6/sub-MT6_ses-contextextinctionretrieval_ecephys.nwb: OK
+2026-12-22 14:36:36,791 [    INFO] [64/179] sub-RErec5/sub-RErec5_ses-contextextinction_ecephys.nwb: OK
+2026-12-22 14:36:38,113 [    INFO] [65/179] sub-RErec5/sub-RErec5_ses-extinction.nwb: OK
+2026-12-22 14:36:38,555 [    INFO] [66/179] sub-RErec5/sub-RErec5_ses-retrieval_ecephys.nwb: OK
+2026-12-22 14:36:38,709 [    INFO] [67/179] sub-RErec5/sub-RErec5_ses-contextextinctionretrieval_ecephys.nwb: OK
+2026-12-22 14:36:38,817 [    INFO] [68/179] sub-RErec5/sub-RErec5_ses-conditioning_ecephys.nwb: 1 issue
+2026-12-22 14:36:38,989 [    INFO] [69/179] sub-RErec5/sub-RErec5_ses-habituation_ecephys.nwb: OK
+2026-12-22 14:36:39,527 [    INFO] [70/179] sub-BUZ32-REC3/sub-BUZ32-REC3_ses-conditioning_ecephys.nwb: OK
+2026-12-22 14:36:39,744 [    INFO] [71/179] sub-BUZ32-REC3/sub-BUZ32-REC3_ses-retrieval_ecephys.nwb: OK
+2026-12-22 14:36:40,144 [    INFO] [72/179] sub-BUZ32-REC3/sub-BUZ32-REC3_ses-contextextinctionretrieval_ecephys.nwb: OK
+2026-12-22 14:36:41,276 [    INFO] [73/179] sub-BUZ32-REC3/sub-BUZ32-REC3_ses-extinction.nwb: OK
+2026-12-22 14:36:41,471 [    INFO] [74/179] sub-BUZ32-REC3/sub-BUZ32-REC3_ses-contextextinction_ecephys.nwb: OK
+2026-12-22 14:36:41,784 [    INFO] [75/179] sub-SP3/sub-SP3_ses-conditioning.nwb: OK
+2026-12-22 14:36:42,204 [    INFO] [76/179] sub-SP3/sub-SP3_ses-retrieval.nwb: OK
+2026-12-22 14:36:42,348 [    INFO] [77/179] sub-SP3/sub-SP3_ses-contextextinctionretrieval.nwb: OK
+2026-12-22 14:36:42,427 [    INFO] [78/179] sub-BUZ32-REC3/sub-BUZ32-REC3_ses-habituation_ecephys.nwb: OK
+2026-12-22 14:36:42,922 [    INFO] [79/179] sub-SP3/sub-SP3_ses-contextextinction.nwb: OK
+2026-12-22 14:36:43,027 [    INFO] [80/179] sub-SP3/sub-SP3_ses-extinction.nwb: OK
+2026-12-22 14:36:44,178 [    INFO] [81/179] sub-SP3/sub-SP3_ses-habituation.nwb: OK
+2026-12-22 14:36:44,330 [    INFO] [82/179] sub-MT8/sub-MT8_ses-contextextinction.nwb: OK
+2026-12-22 14:36:45,472 [    INFO] [83/179] sub-MT8/sub-MT8_ses-retrieval_ecephys.nwb: OK
+2026-12-22 14:36:45,900 [    INFO] [84/179] sub-MT8/sub-MT8_ses-conditioning_ecephys.nwb: 3 issues
+2026-12-22 14:36:45,982 [    INFO] [85/179] sub-MT8/sub-MT8_ses-habituation_ecephys.nwb: OK
+2026-12-22 14:36:46,096 [    INFO] [86/179] sub-RErec4/sub-RErec4_ses-extinction.nwb: OK
+2026-12-22 14:36:46,102 [    INFO] [87/179] sub-MT8/sub-MT8_ses-contextextinctionretrieval_ecephys.nwb: OK
+2026-12-22 14:36:46,285 [    INFO] [88/179] sub-MT8/sub-MT8_ses-extinction_ecephys.nwb: OK
+2026-12-22 14:36:46,759 [    INFO] [89/179] sub-RErec4/sub-RErec4_ses-conditioning.nwb: OK
+2026-12-22 14:36:47,145 [    INFO] [90/179] sub-RErec4/sub-RErec4_ses-habituation_ecephys.nwb: OK
+2026-12-22 14:36:48,792 [    INFO] [91/179] sub-RErec4/sub-RErec4_ses-contextextinctionretrieval_ecephys.nwb: OK
+2026-12-22 14:36:49,220 [    INFO] [92/179] sub-RErec4/sub-RErec4_ses-contextextinction_ecephys.nwb: OK
+2026-12-22 14:36:49,394 [    INFO] [93/179] sub-SP4/sub-SP4_ses-conditioning.nwb: OK
+2026-12-22 14:36:49,431 [    INFO] [94/179] sub-SP4/sub-SP4_ses-retrieval.nwb: OK
+2026-12-22 14:36:49,557 [    INFO] [95/179] sub-RErec4/sub-RErec4_ses-retrieval_ecephys.nwb: OK
+2026-12-22 14:36:49,631 [    INFO] [96/179] sub-SP4/sub-SP4_ses-extinction.nwb: OK
+2026-12-22 14:36:49,956 [    INFO] [97/179] sub-SP4/sub-SP4_ses-habituation.nwb: OK
+2026-12-22 14:36:50,181 [    INFO] [98/179] sub-SP4/sub-SP4_ses-contextextinctionretrieval.nwb: OK
+2026-12-22 14:36:51,876 [    INFO] [99/179] sub-SP4/sub-SP4_ses-contextextinction.nwb: OK
+2026-12-22 14:36:52,254 [    INFO] [100/179] sub-FP-MT7/sub-FP-MT7_ses-habituation.nwb: OK
+2026-12-22 14:36:52,386 [    INFO] [101/179] sub-RErec1/sub-RErec1_ses-extinction_ecephys.nwb: OK
+2026-12-22 14:36:52,476 [    INFO] [102/179] sub-FP-MT7/sub-FP-MT7_ses-retrieval.nwb: OK
+2026-12-22 14:36:52,830 [    INFO] [103/179] sub-FP-MT7/sub-FP-MT7_ses-extinction.nwb: OK
+2026-12-22 14:36:52,859 [    INFO] [104/179] sub-FP-MT7/sub-FP-MT7_ses-contextextinction.nwb: OK
+2026-12-22 14:36:53,114 [    INFO] [105/179] sub-RErec11/sub-RErec11_ses-habituation_ecephys.nwb: OK
+2026-12-22 14:36:53,236 [    INFO] [106/179] sub-RErec11/sub-RErec11_ses-retrieval_ecephys.nwb: OK
+2026-12-22 14:36:55,062 [    INFO] [107/179] sub-RErec11/sub-RErec11_ses-extinction.nwb: OK
+2026-12-22 14:36:55,085 [    INFO] [108/179] sub-RErec11/sub-RErec11_ses-contextextinction_ecephys.nwb: OK
+2026-12-22 14:36:55,642 [    INFO] [109/179] sub-RErec11/sub-RErec11_ses-conditioning_ecephys.nwb: OK
+2026-12-22 14:36:55,711 [    INFO] [110/179] sub-RErec11/sub-RErec11_ses-contextextinctionretrieval_ecephys.nwb: OK
+2026-12-22 14:36:55,930 [    INFO] [111/179] sub-MT10/sub-MT10_ses-habituation_ecephys.nwb: OK
+2026-12-22 14:36:55,935 [    INFO] [112/179] sub-MT10/sub-MT10_ses-contextextinction.nwb: OK
+2026-12-22 14:36:56,137 [    INFO] [113/179] sub-MT10/sub-MT10_ses-retrieval_ecephys.nwb: OK
+2026-12-22 14:36:56,447 [    INFO] [114/179] sub-MT10/sub-MT10_ses-extinction_ecephys.nwb: OK
+2026-12-22 14:36:58,177 [    INFO] [115/179] sub-MT10/sub-MT10_ses-conditioning_ecephys.nwb: OK
+2026-12-22 14:36:58,493 [    INFO] [116/179] sub-MT10/sub-MT10_ses-contextextinctionretrieval_ecephys.nwb: OK
+2026-12-22 14:36:58,547 [    INFO] [117/179] sub-RErec/sub-RErec_ses-conditioning.nwb: 3 issues
+2026-12-22 14:36:59,138 [    INFO] [118/179] sub-RErec/sub-RErec_ses-retrieval_ecephys.nwb: OK
+2026-12-22 14:36:59,182 [    INFO] [119/179] sub-RErec/sub-RErec_ses-contextextinctionretrieval_ecephys.nwb: OK
+2026-12-22 14:36:59,257 [    INFO] [120/179] sub-RErec/sub-RErec_ses-contextextinction_ecephys.nwb: OK
+2026-12-22 14:36:59,498 [    INFO] [121/179] sub-RErec/sub-RErec_ses-habituation_ecephys.nwb: 1 issue
+2026-12-22 14:36:59,825 [    INFO] [122/179] sub-RErec/sub-RErec_ses-extinction_ecephys.nwb: OK
+2026-12-22 14:37:01,286 [    INFO] [123/179] sub-RErec10/sub-RErec10_ses-extinction.nwb: OK
+2026-12-22 14:37:01,504 [    INFO] [124/179] sub-RErec10/sub-RErec10_ses-retrieval_ecephys.nwb: OK
+2026-12-22 14:37:01,668 [    INFO] [125/179] sub-RErec10/sub-RErec10_ses-conditioning_ecephys.nwb: OK
+2026-12-22 14:37:02,680 [    INFO] [126/179] sub-RErec10/sub-RErec10_ses-contextextinctionretrieval_ecephys.nwb: OK
+2026-12-22 14:37:02,731 [    INFO] [127/179] sub-RErec10/sub-RErec10_ses-contextextinction_ecephys.nwb: OK
+2026-12-22 14:37:02,854 [    INFO] [128/179] sub-RErec10/sub-RErec10_ses-habituation_ecephys.nwb: OK
+2026-12-22 14:37:03,077 [    INFO] [129/179] sub-BUZ32-REC1/sub-BUZ32-REC1_ses-contextextinctionretrieval_ecephys.nwb: OK
+2026-12-22 14:37:03,190 [    INFO] [130/179] sub-BUZ32-REC1/sub-BUZ32-REC1_ses-conditioning_ecephys.nwb: OK
+2026-12-22 14:37:04,072 [    INFO] [131/179] sub-BUZ32-REC1/sub-BUZ32-REC1_ses-extinction.nwb: OK
+2026-12-22 14:37:04,948 [    INFO] [132/179] sub-BUZ32-REC1/sub-BUZ32-REC1_ses-contextextinction_ecephys.nwb: OK
+2026-12-22 14:37:05,130 [    INFO] [133/179] sub-BUZ32-REC1/sub-BUZ32-REC1_ses-habituation_ecephys.nwb: OK
+2026-12-22 14:37:05,459 [    INFO] [134/179] sub-MT7/sub-MT7_ses-conditioning_ecephys.nwb: OK
+2026-12-22 14:37:05,603 [    INFO] [135/179] sub-MT7/sub-MT7_ses-retrieval_ecephys.nwb: OK
+2026-12-22 14:37:05,688 [    INFO] [136/179] sub-MT7/sub-MT7_ses-contextextinction.nwb: OK
+2026-12-22 14:37:06,209 [    INFO] [137/179] sub-MT7/sub-MT7_ses-contextextinctionretrieval_ecephys.nwb: OK
+2026-12-22 14:37:06,324 [    INFO] [138/179] sub-MT7/sub-MT7_ses-extinction_ecephys.nwb: OK
+2026-12-22 14:37:06,809 [    INFO] [139/179] sub-MT7/sub-MT7_ses-habituation_ecephys.nwb: OK
+2026-12-22 14:37:08,203 [    INFO] [140/179] sub-FP-MT3/sub-FP-MT3_ses-contextextinctionretrieval.nwb: OK
+2026-12-22 14:37:08,235 [    INFO] [141/179] sub-FP-MT3/sub-FP-MT3_ses-conditioning.nwb: OK
+2026-12-22 14:37:08,293 [    INFO] [142/179] sub-FP-MT3/sub-FP-MT3_ses-retrieval.nwb: OK
+2026-12-22 14:37:08,458 [    INFO] [143/179] sub-FP-MT3/sub-FP-MT3_ses-habituation.nwb: OK
+2026-12-22 14:37:08,766 [    INFO] [144/179] sub-FP-MT3/sub-FP-MT3_ses-contextextinction.nwb: OK
+2026-12-22 14:37:09,125 [    INFO] [145/179] sub-MT1/sub-MT1_ses-retrieval_ecephys.nwb: OK
+2026-12-22 14:37:09,326 [    INFO] [146/179] sub-FP-MT3/sub-FP-MT3_ses-extinction.nwb: OK
+2026-12-22 14:37:10,017 [    INFO] [147/179] sub-MT1/sub-MT1_ses-contextextinctionretrieval_ecephys.nwb: OK
+2026-12-22 14:37:10,724 [    INFO] [148/179] sub-MT1/sub-MT1_ses-contextextinction.nwb: OK
+2026-12-22 14:37:11,444 [    INFO] [149/179] sub-RErec6/sub-RErec6_ses-habituation_ecephys.nwb: OK
+2026-12-22 14:37:11,597 [    INFO] [150/179] sub-MT1/sub-MT1_ses-conditioning_ecephys.nwb: OK
+2026-12-22 14:37:11,614 [    INFO] [151/179] sub-RErec6/sub-RErec6_ses-contextextinctionretrieval_ecephys.nwb: OK
+2026-12-22 14:37:11,622 [    INFO] [152/179] sub-RErec6/sub-RErec6_ses-extinction.nwb: OK
+2026-12-22 14:37:12,171 [    INFO] [153/179] sub-RErec6/sub-RErec6_ses-contextextinction_ecephys.nwb: OK
+2026-12-22 14:37:12,404 [    INFO] [154/179] sub-RErec6/sub-RErec6_ses-retrieval_ecephys.nwb: 3 issues
+2026-12-22 14:37:13,339 [    INFO] [155/179] sub-RErec6/sub-RErec6_ses-conditioning_ecephys.nwb: 4 issues
+2026-12-22 14:37:13,785 [    INFO] [156/179] sub-MT5/sub-MT5_ses-habituation_ecephys.nwb: OK
+2026-12-22 14:37:14,593 [    INFO] [157/179] sub-MT5/sub-MT5_ses-contextextinctionretrieval_ecephys.nwb: OK
+2026-12-22 14:37:14,751 [    INFO] [158/179] sub-MT5/sub-MT5_ses-conditioning_ecephys.nwb: OK
+2026-12-22 14:37:14,752 [    INFO] [159/179] sub-MT5/sub-MT5_ses-retrieval_ecephys.nwb: OK
+2026-12-22 14:37:14,768 [    INFO] [160/179] sub-MT5/sub-MT5_ses-contextextinction.nwb: OK
+2026-12-22 14:37:15,326 [    INFO] [161/179] sub-MT5/sub-MT5_ses-extinction_ecephys.nwb: OK
+2026-12-22 14:37:15,391 [    INFO] [162/179] sub-SP6/sub-SP6_ses-contextextinction.nwb: OK
+2026-12-22 14:37:16,642 [    INFO] [163/179] sub-SP6/sub-SP6_ses-conditioning.nwb: OK
+2026-12-22 14:37:16,745 [    INFO] [164/179] sub-SP6/sub-SP6_ses-contextextinctionretrieval.nwb: OK
+2026-12-22 14:37:17,637 [    INFO] [165/179] sub-SP6/sub-SP6_ses-retrieval.nwb: OK
+2026-12-22 14:37:17,678 [    INFO] [166/179] sub-SP6/sub-SP6_ses-extinction.nwb: OK
+2026-12-22 14:37:17,852 [    INFO] [167/179] sub-SP6/sub-SP6_ses-habituation.nwb: OK
+2026-12-22 14:37:17,986 [    INFO] [168/179] sub-SP2/sub-SP2_ses-extinction.nwb: OK
+2026-12-22 14:37:18,227 [    INFO] [169/179] sub-SP2/sub-SP2_ses-contextextinctionretrieval.nwb: OK
+2026-12-22 14:37:18,296 [    INFO] [170/179] sub-SP2/sub-SP2_ses-retrieval.nwb: OK
+2026-12-22 14:37:19,582 [    INFO] [171/179] sub-SP2/sub-SP2_ses-conditioning.nwb: OK
+2026-12-22 14:37:19,795 [    INFO] [172/179] sub-SP2/sub-SP2_ses-contextextinction.nwb: OK
+2026-12-22 14:37:20,225 [    INFO] [173/179] sub-SP2/sub-SP2_ses-habituation.nwb: OK
+2026-12-22 14:37:20,855 [    INFO] [174/179] sub-RErec7/sub-RErec7_ses-retrieval_ecephys.nwb: OK
+2026-12-22 14:37:20,934 [    INFO] [175/179] sub-RErec7/sub-RErec7_ses-extinction.nwb: OK
+2026-12-22 14:37:20,947 [    INFO] [176/179] sub-RErec7/sub-RErec7_ses-contextextinction_ecephys.nwb: OK
+2026-12-22 14:37:21,177 [    INFO] [177/179] sub-RErec7/sub-RErec7_ses-habituation_ecephys.nwb: OK
+2026-12-22 14:37:21,289 [    INFO] [178/179] sub-RErec7/sub-RErec7_ses-conditioning_ecephys.nwb: OK
+2026-12-22 14:37:22,486 [    INFO] [179/179] sub-RErec7/sub-RErec7_ses-contextextinctionretrieval_ecephys.nwb: OK
+2026-12-22 14:37:23,774 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 199
+By severity:
+  WARNING: 20
+  INFO: 179
+By validator:
+  dandi: 179
+  nwbinspector: 20
+By standard:
+  DANDI-LAYOUT: 179
+  N/A: 20
+2026-12-22 14:37:23,775 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.22-14.36.00Z-4009.log
+dandi validate exited with 0
+=== Summarizing results ===
+2026-12-22 14:37:24,365 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.22-14.37.24Z-43817.log
+=== Writing results ===
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
+run(ok): /home/runner/work/002052/002052/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4 (dataset) [apptainer exec --cleanenv code/envs/dand...]
+add(ok): derivatives/validation.jsonl (file)
+add(ok): derivatives/validation.jsonl.gz (file)
+add(ok): derivatives/validation_summary.txt (file)
+add(ok): sourcedata/002052/dandiset.yaml (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 4)
+  get (notneeded: 5)
+  run (ok: 1)
+  save (ok: 1)
+2026-12-22T14:37:25+0000 [INFO    ] con-duct: Summary:
+Exit Code: 0
+Command: datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4: dandi validate (streaming) of Dandiset 002052 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/002052 --output ./derivatives bash './code/run.sh' '.' '002052' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/002052/draft/dandiset.yaml?versionId=zu6UBlHYPE1pseHHHmfODwy9tlfauDme'
+Log files location: ./logs/duct_
+Wall Clock Time: 89.265 sec
+Memory Peak Usage (RSS): 2.3 GB
+Memory Average Usage (RSS): 1.9 GB
+Virtual Memory Peak Usage (VSZ): 2.2 TB
+Virtual Memory Average Usage (VSZ): 268.5 GB
+Memory Peak Percentage: 13.10%
+Memory Average Percentage: 10.89%
+CPU Peak Usage: 480.40%
+Average CPU Usage: 177.77%
+
